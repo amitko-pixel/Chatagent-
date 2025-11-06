@@ -6,6 +6,18 @@
 
 Instantly create a knowledgeable AI chatbot for any website. Firestarter crawls your site, indexes the content, and provides a ready-to-use RAG-powered chat interface and an OpenAI-compatible API endpoint.
 
+## NEW: Leads Enricher with Firecrawl MCP
+
+Automatically enrich your sales leads with company data using Firecrawl's Model Context Protocol (MCP). Upload a CSV of leads and get back enriched data including company descriptions, technology stacks, contact information, and social media profiles.
+
+**[View Leads Enricher Documentation](LEADS_ENRICHER_README.md)** | **[Try it at /leads](http://localhost:3000/leads)**
+
+Key Features:
+- Single lead or batch CSV enrichment
+- Structured data extraction using AI
+- Export enriched leads as CSV
+- Integration with Firecrawl MCP server
+
 ## Technologies
 
 - **Firecrawl**: Web scraping and content aggregation

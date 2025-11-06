@@ -1,0 +1,6 @@
+company,website,email,phone,industry,location
+OpenAI,openai.com,contact@openai.com,,Artificial Intelligence,San Francisco
+Anthropic,anthropic.com,hello@anthropic.com,,AI Research,San Francisco
+Firecrawl,firecrawl.dev,hello@firecrawl.dev,,Web Scraping,Remote
+Vercel,vercel.com,sales@vercel.com,,Cloud Platform,San Francisco
+Upstash,upstash.com,support@upstash.com,,Database,Remote
